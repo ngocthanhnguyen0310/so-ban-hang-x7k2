@@ -1,5 +1,5 @@
 // Tăng số phiên bản khi phát hành bản mới để điện thoại tải lại file.
-const CACHE = 'sbh-v1';
+const CACHE = 'sbh-v2';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
